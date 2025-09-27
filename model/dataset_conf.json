@@ -1,0 +1,14 @@
+{
+  "video_dir": {
+    "dataset\\conv1D_o\\hc": 0,
+    "dataset\\conv1D_o\\mdd": 1
+  },
+  "audio_dir": {
+    "dataset\\wave2vec2\\hc": 0,
+    "dataset\\wave2vec2\\mdd": 1
+  },
+  "zhongyi_dir": {
+      "dataset\\zhongyi\\hc": 0,
+      "dataset\\zhongyi\\mdd": 1
+  }
+}
