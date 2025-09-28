@@ -11,7 +11,7 @@ We provide the training script for our model along with the pre-trained model it
 
 ## Usage
 
-1 Download Provided Dataset Features.
+1 Download Provided Dataset Features.(https://huggingface.co/datasets/Mar-rill/AVDD-TCMI-dataset)
 
 2 Update the `model/dataset_conf.json` file to point to the path of the downloaded dataset.
 
